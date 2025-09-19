@@ -1,0 +1,43 @@
+* {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  justify-content: center;
+  transform: translateX(50%);
+  transform: translateY(50%);
+}
+
+/*TEXTO H1 INICIAL DO FORMULÁRIO*/
+h1 {
+  text-align: center;
+}
+/*FORMULÁRIO*/
+form {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: repeat(0,35px);
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  gap: 15px;
+  border: solid black 3px;
+  border-radius: 10px;
+  width: 350px;
+  padding: 10px;
+}
+
+/*BOTÃO DE ENVIAR*/
+#enviar, #fechar {
+  background-color: white;
+  border-radius: 8px;
+  border: solid black 1px;
+}
+#enviada {
+  display: none;
+}
